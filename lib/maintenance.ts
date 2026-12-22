@@ -35,7 +35,7 @@ import { ORG, SITE_URL } from "@/lib/links";
  */
 
 /** THE SWITCH. true = the public site shows the maintenance page. */
-const MAINTENANCE_DEFAULT = true;
+const MAINTENANCE_DEFAULT = false;
 
 export const MAINTENANCE_MODE =
   process.env.MAINTENANCE === "off" ? false : process.env.MAINTENANCE === "on" ? true : MAINTENANCE_DEFAULT;
